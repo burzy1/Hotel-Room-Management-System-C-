@@ -1,15 +1,56 @@
-**Key Features**
-• Add and manage hotel room details
-• Book and release rooms
-• Check room availability
-• Single and Double room types
-• Implemented using OOP concepts in C++
-**Technologies Used**
-C++
-Object-Oriented Programming (OOP)
-Standard Template Library (STL)
-**How to Run**
-1. Download the project
-2. Open the .cpp file in a C++ compiler
-3. Compile and run the program
-4. Choose options from the menu
+# Hotel Room Management System (C++)
+
+Console-based inheritance exercise modeling hotel and room operations.
+
+![Language](https://img.shields.io/badge/Project-C%2B%2B-2563eb) ![Scope](https://img.shields.io/badge/Scope-Academic%20project-64748b)
+
+## Features
+
+- Enter hotel and room details.
+- single and double room types with nightly prices.
+- book and release the room.
+- availability status..
+
+## Architecture
+
+```mermaid
+flowchart TD
+    Hotel --> Room --> Single[Single Type Room]
+    Room --> Double[Double Type Room]
+```
+
+`4.cpp` defines Hotel, Room, Single_Type_Room and Double_Type_Room classes and the menu.
+
+## Getting started
+
+Clone the repository and open its root in a terminal. Windows commands below assume Python, Node.js or a GCC C++ compiler is available as appropriate.
+
+```powershell
+git clone https://github.com/burhanahmad878/Hotel-Room-Management-System-C-.git
+cd Hotel-Room-Management-System-C-
+g++ -std=c++17 4.cpp -o hotel.exe
+.\hotel.exe
+```
+
+
+## Verification
+
+**Source snapshot result:** Compiled with GCC in C++17 mode.
+
+To reproduce the relevant check (run from the appropriate source directory):
+
+```text
+g++ -std=c++17 4.cpp -o hotel.exe
+```
+
+## Limitations and future improvements
+
+In-memory demonstration with one independently managed Room object. No persistent booking database, date ranges or multi-room inventory.
+
+## Author
+
+[Burhan Ahmad](https://github.com/burhanahmad878) — Software Engineering student.
+
+## License
+
+No new license is granted by this documentation. Check the repository for existing licensing terms before redistribution.
