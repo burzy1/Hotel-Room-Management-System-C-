@@ -1,0 +1,17 @@
+Enter Room Type: Enter Price per Night: 
+--- Single Room Details ---
+Room Type: Single
+Price per Night: 100
+Enter Room Type: Enter Price per Night: 
+--- Double Room Details ---
+Room Type: Double
+Price per Night: 200
+
+--- Hotel Room Management System ---
+1. Set Room Details
+2. Get Room Details
+3. Book Room
+4. Release Room
+5. Display Hotel Info
+6. Exit
+Enter your choice: Exiting the program. Thank you!
